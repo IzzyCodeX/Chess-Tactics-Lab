@@ -1,5 +1,5 @@
 .hero{
-    padding: 90px 0 100px;
+    padding: 20px 0 100px;
     max-width: 750px;
 }
 
@@ -7,5 +7,43 @@
     color: #035352;
     font-size: 0.8rem;
     font-weight: 700;
-    
+    letter-spacing: 2px;
+    margin-bottom: 20px;
 }
+
+.hero h1 {
+    color: #30332d;
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    line-height: 1.15;
+    margin: 0 0 24px;
+    font-weight: 800;
+}
+
+.hero-description {
+    color: #666960;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    max-width: 600px;
+    margin-bottom: 32px;
+}
+
+.primary-button {
+    background-color: #035352;
+    color: #ffffff;
+    border: none;
+    padding: 15px 26px;
+    border-radius: 5px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.primary-button:hover {
+    background-color: #02403f;
+}
+
+.primary-button span{
+    margin-left: 10px;
+}
+

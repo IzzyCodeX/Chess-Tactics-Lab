@@ -34,8 +34,9 @@ button, a{
 .navbar{
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  /*align-items: center;*/
   padding: 28px 0;
+  border-bottom: 1.5px solid #035352;
 }
 
 .brand {
