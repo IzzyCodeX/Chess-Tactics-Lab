@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import './App.css'
+import chessBoard from './assets/Chess-board.png';
 
 function App() {
   const [trainingMessage, setTrainingMessage] = useState('');
@@ -22,6 +23,7 @@ function App() {
       </header>
 
       <section className="hero" id="home">
+        <div className='hero-content'>
         <p className="eyebrow">
           WELCOME TO YOUR TRAINING SPACE
         </p>
@@ -29,7 +31,7 @@ function App() {
         <h1>THINK BETTER, PLAY SMARTER</h1>
 
         <p className="hero-description">
-          Improve your tactical vision, recognize patterns,and became a more confident chess player.
+          Improve your tactical vision, recognize patterns, and become a more confident chess player.
         </p>
 
         <button className='primary-button' onClick={handleStartTraining}>
@@ -41,9 +43,11 @@ function App() {
             {trainingMessage}
           </p>
         )}
+        </div>
 
         <div className='hero-visual'>
-          <img src="/client/src/assets/Chess-board.png" alt="Knight checking the king" 
+          <img src={chessBoard}
+           alt="Knight checking the king" 
           className='hero-image'/>
         </div>
       </section>
