@@ -28,13 +28,13 @@ button, a{
 .app {
   min-height: 100vh;
   background-color: #faf9f6;
-  padding: 0 8%;
+  padding: 0 clamp(20px, 4vw, 64px);
 }
 
 .navbar{
   display: flex;
   justify-content: space-between;
-  /*align-items: center;*/
+  align-items: center;
   padding: 28px 0;
   border-bottom: 1.5px solid #035352;
 }

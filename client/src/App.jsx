@@ -41,6 +41,11 @@ function App() {
             {trainingMessage}
           </p>
         )}
+
+        <div className='hero-visual'>
+          <img src="/client/src/assets/Chess-board.png" alt="Knight checking the king" 
+          className='hero-image'/>
+        </div>
       </section>
 
       <section className='progress-section' id='progress'>
