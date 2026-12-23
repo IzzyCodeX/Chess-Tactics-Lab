@@ -72,12 +72,18 @@
     display: block;
 }
 
+
+
 @media (max-width: 820px) {
     .hero {
         grid-template-columns: 1fr;
         padding: 36px 0 64px;
     }
+    .hero-visual{
+        display: none;
+    }
 }
+
 
 .empty-state{
     padding: 28px;

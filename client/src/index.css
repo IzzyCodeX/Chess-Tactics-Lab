@@ -42,7 +42,7 @@ button, a{
 .brand {
   color: #035352;
   text-decoration: none;
-  font-size: 1rem;
+  font-size: 1.5rem;
   font-weight: 700;
   letter-spacing: 1px;
 }
@@ -61,4 +61,18 @@ button, a{
 
 .nav-links a:hover{
   color: #035352;
+}
+
+.onMobile{
+    display: none;
+}
+
+@media (max-width: 425px) {
+    .onDestop {
+        display: none;
+    }
+
+    .onMobile{
+        display: inline;
+    }
 }

@@ -13,12 +13,15 @@ function App() {
     <main className="app">
       <header className="navbar">
         <a href="/" className="brand">
-        CHESS TACTICS LAB
+        TACTIQ
         </a>
 
         <nav className="nav-links">
           <a href="#home">Home</a>
-          <a href="#progress">My Progress</a>
+          <a href="#progress">
+            <span className='onDestop'>My Progress</span>
+            <span className='onMobile'>Progress</span>
+          </a>
         </nav>
       </header>
 
